@@ -1,8 +1,8 @@
 {
   "aShareDate": "2026-11-27",
   "usDate": "2026-11-27",
-  "builtAt": "2026-11-29T02:30:52+08:00",
-  "sourceCommit": "355e7a51f0889f8b39d3a3a4936c01750989dfa1",
+  "builtAt": "2026-11-29T18:44:57+08:00",
+  "sourceCommit": "250e345f7f01bce724dc55a62da9db9af7977b48",
   "aShareCoveragePct": 99.9,
   "aShareStocks": 5575,
   "aShareUniverse": 5580,
@@ -222,7 +222,7 @@
     ]
   },
   "marketBaseRatesSha256": "747a265f9e67f53f256f594e697baaaa490b00d168f5ef61eb0699f21bf33a97",
-  "sha256": "b03d96f44c327fe404fc30f4b5546d74d66239a970f4039686dfde1eee6d3100",
+  "sha256": "ee36dc1136630053c296f995b9ca4a26de70015dfd23a4efa85a162de3701ded",
   "marginDate": "2026-11-26",
   "valuationDate": "2026-11-27",
   "valuationBenchmarks": 6,
