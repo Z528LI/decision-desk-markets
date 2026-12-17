@@ -1,103 +1,107 @@
 {
-  "aShareDate": "2026-12-16",
-  "usDate": "2026-12-15",
-  "builtAt": "2026-12-17T04:04:56+08:00",
-  "sourceCommit": "ce3c11cf2ebd3e60bacdcb3e01987726f71f30b8",
-  "aShareCoveragePct": 99.9,
-  "aShareStocks": 5575,
+  "aShareDate": "2026-12-17",
+  "usDate": "2026-12-16",
+  "builtAt": "2026-12-17T20:45:46+08:00",
+  "sourceCommit": "60718d5ca58f66f2989986b9dcf5788b553c373b",
+  "aShareCoveragePct": 92.7,
+  "aShareStocks": 5176,
   "aShareUniverse": 5581,
   "usEtfs": 14,
   "macroSeries": 11,
   "marketBaseHistory": {
-    "from": "2019-01-10",
-    "through": "2026-11-16",
-    "sessions": 1882,
-    "basis": "archived"
+    "from": "2018-06-01",
+    "through": "2026-12-17",
+    "sessions": 2055,
+    "basis": "recomputed"
   },
   "marketBaseRates": {
     "schema": "decision-desk-base-rates/v1",
-    "from": "2019-01-10",
-    "klineEnd": "2026-11-16",
+    "from": "2018-06-01",
+    "klineEnd": "2026-12-17",
     "unconditional": {
-      "days": 1882,
-      "meanPct": 1.3,
-      "upSharePct": 57.0
+      "days": 2055,
+      "meanPct": 0.96,
+      "medianPct": 0.72,
+      "upSharePct": 54.5
     },
     "breadthBuckets": {
       "below20": {
-        "days": 159,
-        "meanPct": 8.3,
-        "medianPct": 6.5,
-        "upSharePct": 68.0
+        "days": 330,
+        "meanPct": 2.79,
+        "medianPct": -0.24,
+        "upSharePct": 49.1
       },
       "20to40": {
-        "days": 499,
-        "meanPct": 1.0,
-        "medianPct": 2.0,
-        "upSharePct": 62.0
+        "days": 491,
+        "meanPct": 0.8,
+        "medianPct": 1.67,
+        "upSharePct": 60.7
       },
       "40to60": {
-        "days": 652,
-        "meanPct": 0.6,
-        "medianPct": 0.2,
-        "upSharePct": 52.0
+        "days": 653,
+        "meanPct": 0.71,
+        "medianPct": 0.33,
+        "upSharePct": 52.2
       },
       "above60": {
-        "days": 572,
-        "meanPct": 0.3,
-        "medianPct": 0.7,
-        "upSharePct": 54.0
+        "days": 581,
+        "meanPct": 0.35,
+        "medianPct": 0.75,
+        "upSharePct": 55.1
       }
     },
-    "marginFrom": "2020-10-09",
+    "marginFrom": "2020-11-11",
     "marginBuckets": {
       "belowMinus5": {
-        "days": 87,
-        "meanPct": 7.8,
-        "medianPct": 7.9,
-        "upSharePct": 92.0
+        "days": 110,
+        "meanPct": 4.88,
+        "medianPct": 6.03,
+        "upSharePct": 75.5
       },
       "minus5to5": {
-        "days": 1220,
-        "meanPct": 0.3,
-        "medianPct": 0.3,
-        "upSharePct": 52.0
+        "days": 1197,
+        "meanPct": 0.32,
+        "medianPct": 0.24,
+        "upSharePct": 51.6
       },
       "above5": {
         "days": 154,
-        "meanPct": 1.4,
+        "meanPct": 1.36,
         "medianPct": 1.6,
         "upSharePct": 63.0
       },
       "all": {
         "days": 1461,
-        "meanPct": 0.9,
-        "medianPct": 0.8,
-        "upSharePct": 55.0
+        "meanPct": 0.78,
+        "medianPct": 0.72,
+        "upSharePct": 54.6
       }
     },
     "washoutEpisodes": [
       {
-        "start": "2019-01-10",
-        "breadthPct": 10.0,
-        "fwd5Pct": 0.4,
-        "fwd20Pct": 5.2,
-        "fwd60Pct": 40.9,
-        "worstWithin60Pct": -5.6,
+        "start": "2018-06-01",
+        "breadthPct": 19.3,
+        "marginPct20": null,
+        "fwd5Pct": -0.0,
+        "fwd20Pct": -11.9,
+        "fwd60Pct": -15.0,
+        "worstWithin60Pct": -18.2,
         "complete": true
       },
       {
         "start": "2022-04-25",
         "breadthPct": 12.0,
+        "marginPct20": -6.1,
         "fwd5Pct": 4.7,
         "fwd20Pct": 12.0,
-        "fwd60Pct": 26.5,
+        "fwd60Pct": 26.6,
         "worstWithin60Pct": -3.6,
         "complete": true
       },
       {
         "start": "2022-09-30",
-        "breadthPct": 19.0,
+        "breadthPct": 19.2,
+        "marginPct20": -4.2,
         "fwd5Pct": 5.2,
         "fwd20Pct": 10.4,
         "fwd60Pct": 7.4,
@@ -106,16 +110,18 @@
       },
       {
         "start": "2024-01-22",
-        "breadthPct": 13.0,
+        "breadthPct": 13.5,
+        "marginPct20": -2.9,
         "fwd5Pct": 1.5,
         "fwd20Pct": 2.7,
         "fwd60Pct": -0.5,
-        "worstWithin60Pct": -19.3,
+        "worstWithin60Pct": -19.2,
         "complete": true
       },
       {
         "start": "2024-06-06",
-        "breadthPct": 18.0,
+        "breadthPct": 18.4,
+        "marginPct20": -1.3,
         "fwd5Pct": 3.7,
         "fwd20Pct": -2.1,
         "fwd60Pct": -3.2,
@@ -124,7 +130,8 @@
       },
       {
         "start": "2026-07-17",
-        "breadthPct": 18.0,
+        "breadthPct": 17.7,
+        "marginPct20": -6.3,
         "fwd5Pct": -2.8,
         "fwd20Pct": 9.2,
         "fwd60Pct": 2.0,
@@ -133,20 +140,22 @@
       },
       {
         "start": "2026-10-12",
-        "breadthPct": 20.0,
+        "breadthPct": 19.9,
+        "marginPct20": -3.2,
         "fwd5Pct": -4.1,
-        "fwd20Pct": -6.6,
+        "fwd20Pct": -6.5,
         "fwd60Pct": null,
-        "worstWithin60Pct": -10.7,
+        "worstWithin60Pct": -19.3,
         "complete": false
       }
     ],
     "deleveragingEpisodes": [
       {
         "start": "2022-01-28",
-        "breadthPct": 46.0,
+        "breadthPct": 45.4,
+        "marginPct20": -5.9,
         "fwd5Pct": 2.1,
-        "fwd20Pct": 4.8,
+        "fwd20Pct": 4.9,
         "fwd60Pct": -15.9,
         "worstWithin60Pct": -21.7,
         "complete": true
@@ -154,15 +163,17 @@
       {
         "start": "2022-04-25",
         "breadthPct": 12.0,
+        "marginPct20": -6.1,
         "fwd5Pct": 4.7,
         "fwd20Pct": 12.0,
-        "fwd60Pct": 26.5,
+        "fwd60Pct": 26.6,
         "worstWithin60Pct": -3.6,
         "complete": true
       },
       {
         "start": "2024-01-31",
-        "breadthPct": 11.0,
+        "breadthPct": 10.7,
+        "marginPct20": -5.4,
         "fwd5Pct": -12.3,
         "fwd20Pct": 6.5,
         "fwd60Pct": 13.5,
@@ -171,34 +182,38 @@
       },
       {
         "start": "2025-01-27",
-        "breadthPct": 69.0,
+        "breadthPct": 68.9,
+        "marginPct20": -5.5,
         "fwd5Pct": 6.8,
-        "fwd20Pct": 10.8,
-        "fwd60Pct": 7.7,
+        "fwd20Pct": 10.7,
+        "fwd60Pct": 7.6,
         "worstWithin60Pct": -3.4,
         "complete": true
       },
       {
         "start": "2025-04-08",
-        "breadthPct": 42.0,
+        "breadthPct": 41.6,
+        "marginPct20": -5.4,
         "fwd5Pct": 8.9,
         "fwd20Pct": 14.6,
-        "fwd60Pct": 24.4,
+        "fwd60Pct": 24.3,
         "worstWithin60Pct": 0.0,
         "complete": true
       },
       {
         "start": "2026-02-13",
-        "breadthPct": 74.0,
+        "breadthPct": 74.4,
+        "marginPct20": -5.2,
         "fwd5Pct": 1.7,
-        "fwd20Pct": -10.4,
+        "fwd20Pct": -10.3,
         "fwd60Pct": 0.7,
-        "worstWithin60Pct": -10.4,
+        "worstWithin60Pct": -10.3,
         "complete": true
       },
       {
         "start": "2026-07-17",
-        "breadthPct": 18.0,
+        "breadthPct": 17.7,
+        "marginPct20": -6.3,
         "fwd5Pct": -2.8,
         "fwd20Pct": 9.2,
         "fwd60Pct": 2.0,
@@ -207,11 +222,12 @@
       },
       {
         "start": "2026-10-15",
-        "breadthPct": 15.0,
+        "breadthPct": 15.1,
+        "marginPct20": -5.5,
         "fwd5Pct": -1.5,
-        "fwd20Pct": -1.1,
+        "fwd20Pct": -1.0,
         "fwd60Pct": null,
-        "worstWithin60Pct": -6.8,
+        "worstWithin60Pct": -15.7,
         "complete": false
       }
     ],
@@ -221,13 +237,13 @@
       "Breadth = share of stocks above their 250-day average (stocks with at least 250 sessions)."
     ]
   },
-  "marketBaseRatesSha256": "747a265f9e67f53f256f594e697baaaa490b00d168f5ef61eb0699f21bf33a97",
-  "sha256": "ff95f94d1dcdb2e904d295ec74d9732e6f0b9b896be6f9daefdcf92a137becf7",
-  "marginDate": "2026-12-15",
+  "marketBaseRatesSha256": "a65075b1a11a7a64dbe11ee31ea3d75baadc5437838d007797aeed893984cd62",
+  "sha256": "ff44b8990f9d9b8662a5b9de6c61bcb1a35d593a44302cbeb7597659b2ebad01",
+  "marginDate": "2026-12-16",
   "valuationDate": "2026-12-11",
   "valuationBenchmarks": 6,
-  "aShareSuspended": 5,
-  "aShareTradableCoveragePct": 99.98,
+  "aShareSuspended": 6,
+  "aShareTradableCoveragePct": 92.84,
   "usBreadthSample": 503,
   "valuationHistoryIndices": 5,
   "valuationPbHistoryIndices": 6,
