@@ -1,35 +1,35 @@
 {
-  "aShareDate": "2026-12-18",
-  "usDate": "2026-12-17",
-  "builtAt": "2026-12-19T00:34:27+08:00",
-  "sourceCommit": "3d5a416eb1e48fe5275eae4556acdfb317add341",
-  "aShareCoveragePct": 98.3,
-  "aShareStocks": 5488,
+  "aShareDate": "2026-12-22",
+  "usDate": "2026-12-21",
+  "builtAt": "2026-12-22T18:49:09+08:00",
+  "sourceCommit": "67a23f9089649e835c90b89f15d72c06cc4a5380",
+  "aShareCoveragePct": 98.2,
+  "aShareStocks": 5483,
   "aShareUniverse": 5582,
   "usEtfs": 14,
   "macroSeries": 11,
   "marketBaseHistory": {
     "from": "2018-06-01",
-    "through": "2026-12-18",
-    "sessions": 2056,
+    "through": "2026-12-22",
+    "sessions": 2058,
     "basis": "recomputed"
   },
   "marketBaseRates": {
     "schema": "decision-desk-base-rates/v1",
     "from": "2018-06-01",
-    "klineEnd": "2026-12-18",
+    "klineEnd": "2026-12-22",
     "unconditional": {
-      "days": 2056,
+      "days": 2058,
       "meanPct": 0.97,
-      "medianPct": 0.74,
+      "medianPct": 0.75,
       "upSharePct": 54.7
     },
     "breadthBuckets": {
       "below20": {
-        "days": 331,
-        "meanPct": 2.8,
-        "medianPct": -0.24,
-        "upSharePct": 49.2
+        "days": 333,
+        "meanPct": 2.82,
+        "medianPct": -0.13,
+        "upSharePct": 49.5
       },
       "20to40": {
         "days": 490,
@@ -50,19 +50,19 @@
         "upSharePct": 55.1
       }
     },
-    "marginFrom": "2020-11-12",
+    "marginFrom": "2020-11-16",
     "marginBuckets": {
       "belowMinus5": {
-        "days": 111,
-        "meanPct": 4.91,
+        "days": 113,
+        "meanPct": 4.94,
         "medianPct": 6.16,
-        "upSharePct": 75.7
+        "upSharePct": 76.1
       },
       "minus5to5": {
-        "days": 1196,
+        "days": 1194,
         "meanPct": 0.33,
-        "medianPct": 0.26,
-        "upSharePct": 51.8
+        "medianPct": 0.27,
+        "upSharePct": 51.9
       },
       "above5": {
         "days": 154,
@@ -72,9 +72,9 @@
       },
       "all": {
         "days": 1461,
-        "meanPct": 0.79,
-        "medianPct": 0.73,
-        "upSharePct": 54.8
+        "meanPct": 0.8,
+        "medianPct": 0.76,
+        "upSharePct": 55.0
       }
     },
     "washoutEpisodes": [
@@ -85,7 +85,7 @@
         "fwd5Pct": -0.0,
         "fwd20Pct": -11.9,
         "fwd60Pct": -15.0,
-        "worstWithin60Pct": -18.1,
+        "worstWithin60Pct": -18.2,
         "complete": true
       },
       {
@@ -237,13 +237,13 @@
       "Breadth = share of stocks above their 250-day average (stocks with at least 250 sessions)."
     ]
   },
-  "marketBaseRatesSha256": "3d6563e1fbf056c30ad6d3c4c4c903d63e1639796db2c1d8f53d67ee4b984b3d",
-  "sha256": "b81eeeb00e994bb4046bb37e76cbbbc0c9aab4dc32b19238c4e0a3c8a08a6328",
-  "marginDate": "2026-12-17",
+  "marketBaseRatesSha256": "f0e0c7008966a69f266a2cff69a0b1da852612963a0446da54c49007b5ab0eec",
+  "sha256": "635f04251dd3c76d1ee66786a941dc11e60b691a096111c591bfa026272a8a0e",
+  "marginDate": "2026-12-21",
   "valuationDate": "2026-12-17",
   "valuationBenchmarks": 6,
-  "aShareSuspended": 5,
-  "aShareTradableCoveragePct": 98.4,
+  "aShareSuspended": 7,
+  "aShareTradableCoveragePct": 98.35,
   "usBreadthSample": 503,
   "valuationHistoryIndices": 5,
   "valuationPbHistoryIndices": 6,
