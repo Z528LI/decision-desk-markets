@@ -1,35 +1,35 @@
 {
-  "aShareDate": "2026-12-30",
-  "usDate": "2026-12-29",
-  "builtAt": "2026-12-31T02:06:01+08:00",
-  "sourceCommit": "bb6dfde7c35f968209646b6190973164f37d5e42",
+  "aShareDate": "2026-12-31",
+  "usDate": "2026-12-30",
+  "builtAt": "2026-12-31T18:51:56+08:00",
+  "sourceCommit": "740b03de062dba7c1d6505c6e39722011d597b0e",
   "aShareCoveragePct": 97.8,
   "aShareStocks": 5461,
-  "aShareUniverse": 5584,
+  "aShareUniverse": 5586,
   "usEtfs": 14,
   "macroSeries": 11,
   "marketBaseHistory": {
     "from": "2018-06-01",
-    "through": "2026-12-30",
-    "sessions": 2064,
+    "through": "2026-12-31",
+    "sessions": 2065,
     "basis": "recomputed"
   },
   "marketBaseRates": {
     "schema": "decision-desk-base-rates/v1",
     "from": "2018-06-01",
-    "klineEnd": "2026-12-30",
+    "klineEnd": "2026-12-31",
     "unconditional": {
-      "days": 2064,
+      "days": 2065,
       "meanPct": 0.97,
-      "medianPct": 0.74,
-      "upSharePct": 54.7
+      "medianPct": 0.73,
+      "upSharePct": 54.6
     },
     "breadthBuckets": {
       "below20": {
-        "days": 339,
-        "meanPct": 2.76,
-        "medianPct": -0.24,
-        "upSharePct": 49.3
+        "days": 340,
+        "meanPct": 2.74,
+        "medianPct": -0.25,
+        "upSharePct": 49.1
       },
       "20to40": {
         "days": 490,
@@ -50,7 +50,7 @@
         "upSharePct": 55.1
       }
     },
-    "marginFrom": "2020-11-24",
+    "marginFrom": "2020-11-25",
     "marginBuckets": {
       "belowMinus5": {
         "days": 117,
@@ -237,13 +237,13 @@
       "Breadth = share of stocks above their 250-day average (stocks with at least 250 sessions)."
     ]
   },
-  "marketBaseRatesSha256": "a0b9e37f627cf99ca484247414bfc60129ddcaba099cc9ec56a61922fed1454b",
-  "sha256": "beff2cc84c99720cdc5a1eee0cd8db377055574779eb5d3df8a6ffa1437e6663",
-  "marginDate": "2026-12-29",
+  "marketBaseRatesSha256": "7d3a4f08a48d9dd2b420d296f194909eb196e1f9315cc40bd6167f877ac2fd08",
+  "sha256": "a872e9e399c277eac9af228b02b1a0a747621b211c72a4a5eb826d1648d5393f",
+  "marginDate": "2026-12-30",
   "valuationDate": "2026-12-24",
   "valuationBenchmarks": 6,
-  "aShareSuspended": 8,
-  "aShareTradableCoveragePct": 97.94,
+  "aShareSuspended": 7,
+  "aShareTradableCoveragePct": 97.88,
   "usBreadthSample": 503,
   "valuationHistoryIndices": 5,
   "valuationPbHistoryIndices": 6,
